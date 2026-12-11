@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trustcheck": {
+      "type": "http",
+      "url": "https://trustcheckapp.com/mcp"
+    }
+  }
+}

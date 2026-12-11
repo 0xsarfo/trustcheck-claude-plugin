@@ -1,0 +1,27 @@
+{
+  "name": "trustcheck",
+  "version": "1.0.0",
+  "description": "Check before you pay in Ghana: phone numbers, social accounts, websites, businesses, regulator licences, scam warnings, MoMo messages, used cars by VIN and shop prices, from TrustCheck (trustcheckapp.com).",
+  "author": {
+    "name": "TrustCheck",
+    "email": "support@trustcheckapp.com",
+    "url": "https://trustcheckapp.com"
+  },
+  "homepage": "https://trustcheckapp.com/claude",
+  "repository": "https://github.com/0xsarfo/trustcheck-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ghana",
+    "scam",
+    "fraud",
+    "trust",
+    "mobile-money",
+    "momo",
+    "vin",
+    "car-check",
+    "price-check",
+    "licence"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://trustcheckapp.com/legal/privacy-policy#claude"
+}

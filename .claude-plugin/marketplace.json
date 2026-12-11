@@ -1,0 +1,15 @@
+{
+  "name": "trustcheck",
+  "description": "TrustCheck: check before you pay in Ghana.",
+  "owner": {
+    "name": "TrustCheck",
+    "email": "support@trustcheckapp.com"
+  },
+  "plugins": [
+    {
+      "name": "trustcheck",
+      "source": "./",
+      "description": "Check before you pay in Ghana: numbers, sellers, businesses, licences, scam warnings, MoMo messages, cars and prices."
+    }
+  ]
+}
