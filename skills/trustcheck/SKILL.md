@@ -1,6 +1,6 @@
 ---
 name: trustcheck
-description: Use when someone in Ghana is about to pay, send mobile money to, buy from or deal with a person, seller, business, website, lender, investment firm or car seller, or got a suspicious MoMo/payment message, or asks whether a price, phone number, Instagram/TikTok/Facebook vendor, company licence or used car (VIN) can be trusted. Also for Ghana money facts: cedi exchange rates, Treasury bill rates, fuel prices, MoMo charges, loan costs and TraffiTech traffic fines. Uses the TrustCheck tools (trustcheckapp.com).
+description: "Use when someone in Ghana is about to pay, send mobile money to, buy from or deal with a person, seller, business, website, lender, investment firm or car seller, or got a suspicious MoMo/payment message, or asks whether a price, phone number, Instagram/TikTok/Facebook vendor, company licence or used car (VIN) can be trusted. Also for Ghana money facts: cedi exchange rates, Treasury bill rates, fuel prices, MoMo charges, loan costs and TraffiTech traffic fines. Uses the TrustCheck tools (trustcheckapp.com)."
 ---
 
 # TrustCheck: check before you pay in Ghana
