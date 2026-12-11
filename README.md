@@ -31,6 +31,10 @@ Check before you pay in Ghana. This plugin connects Claude to [TrustCheck](https
 
 The plugin runs no code on your computer. It contains a skill, which is text, and the address of TrustCheck's server. When Claude uses a tool, it sends TrustCheck only that tool's input, such as the number, VIN, product name or message text. TrustCheck does not receive your name, your Claude account or your conversation. Details: [TrustCheck in Claude](https://trustcheckapp.com/claude) and the [privacy policy](https://trustcheckapp.com/legal/privacy-policy#claude).
 
+## TrustCheck's own paid service in results
+
+Every tool is free to use. One result carries a line about a paid TrustCheck service: `check_number_or_account` returns `next_steps.investigation`, which offers hand research of the number by TrustCheck staff for GH₵20, paid on trustcheckapp.com. The skill tells Claude to share that link only when the person wants more than the data shows. Results carry no affiliate links and no other promotion.
+
 ## Support
 
 support@trustcheckapp.com · https://trustcheckapp.com/contact
